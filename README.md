@@ -99,7 +99,7 @@ Task 36/
    - `MONGO_URI`: Your MongoDB Atlas connection string
    - `JWT_SECRET`: Secret key used to sign and verify JWT tokens
    - `CLIENT_URL`: Frontend origin allowed by CORS (default: `http://localhost:5173`)
-4. For the frontend, `frontend/.env.example` defines `VITE_API_URL=http://localhost:5000` (optional to copy to `frontend/.env` if you need a custom backend URL).
+4. For the frontend, `frontend/.env.example` defines `VITE_API_BASE_URL=http://localhost:5000` (for production on Vercel, set `VITE_API_BASE_URL` to your Render backend URL).
 
 ## Installation
 
